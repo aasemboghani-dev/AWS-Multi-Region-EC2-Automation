@@ -1,4 +1,3 @@
-
 import boto3
 import os
 from datetime import datetime
@@ -11,7 +10,7 @@ DRY_RUN = os.environ.get(
 INSTANCES = [
     {
         "name": "Singapore",
-        "id": "i-07159a2ca75b311e5",
+        "id": "i-YOUR-SINGAPORE-ID",
         "region": "ap-southeast-1",
         "timezone": "Asia/Singapore",
         "start": "09:00",
@@ -19,7 +18,7 @@ INSTANCES = [
     },
     {
         "name": "Virginia",
-        "id": "i-0ae5912f06bd8b037",
+        "id": "i-YOUR-VIRGINIA-ID",
         "region": "us-east-1",
         "timezone": "America/New_York",
         "start": "02:00",
@@ -27,7 +26,7 @@ INSTANCES = [
     },
     {
         "name": "Mumbai",
-        "id": "i-0d4d4bf04914d68a3",
+        "id": "i-YOUR-MUMBAI-ID",
         "region": "ap-south-1",
         "timezone": "Asia/Kolkata",
         "start": "19:00",
@@ -35,7 +34,7 @@ INSTANCES = [
     },
     {
         "name": "Frankfurt",
-        "id": "i-0a3a5c55e98a41c6d",
+        "id": "i-YOUR-FRANKFURT-ID",
         "region": "eu-central-1",
         "timezone": "Europe/Berlin",
         "start": "15:00",
